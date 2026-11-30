@@ -5,7 +5,7 @@
 Download the **Lost Ark** pack: a spoofer for Server-side bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/rJ8eOMPI9X0qMICuK"><img src="button.svg" alt="Read the guide" height="46"></a>
+  <a href="https://share.google/fhU3q9EdxeXpYM6jl"><img src="button.svg" alt="Read the guide" height="46"></a>
 </p>
 
 ## 📝 Keeping A Record That Stays Useful
