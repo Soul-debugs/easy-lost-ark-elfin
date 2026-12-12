@@ -199,7 +199,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Lost Ark · Updated 2026-12-11 · Shared under the MIT License*
+*Lost Ark · Updated 2026-12-12 · Shared under the MIT License*
 
 
-Updated 2026-12-11.
+Updated 2026-12-12.
